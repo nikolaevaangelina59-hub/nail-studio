@@ -1,0 +1,100 @@
+:root {
+    --main: #D8C4D8;
+    --menu: #967397;
+    --accent: #E8A9C9;
+    --bg: #FFF5FA;
+    --text: #493849;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 25px 40px;
+    background: var(--main);
+    color: white;
+}
+
+.logo {
+    font-size: 48px;
+}
+
+.menu {
+    background: var(--menu);
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+}
+
+.menu a {
+    display: block;
+    padding: 14px 20px;
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover,
+.menu a.active {
+    background: var(--accent);
+}
+
+.content {
+    max-width: 1000px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 28px;
+    background: var(--accent);
+    color: white;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.footer {
+    text-align: center;
+    padding: 25px;
+    background: var(--text);
+    color: white;
+}
