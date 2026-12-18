@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #FFF0F5;
+    color: #493849;
+    line-height: 1.6;
+}
+/* Шапка */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 25px 40px;
+    background-color: #D8C4D8;
+    color: white;
+}
+.logo {
+    font-size: 48px;
+    font-weight: bold;
+}
+/* Меню */
+.menu {
+    background-color: #967397;
+}
+.menu ul {
+    display: flex;
+    list-style: none;
+}
+.menu a {
+    display: block;
+    padding: 14px 20px;
+    color: white;
+    text-decoration: none;
+}
+.menu a:hover,
+.menu a.active {
+    background-color: #E8A9C9;
+    color: #493849;
+}
+/* Основная часть */
+.content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+.hero {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+/* Кнопка */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 28px;
+    background-color: #E8A9C9;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+/* Карточки */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+/* Подвал */
+.footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #493849;
+    color: white;
+}
